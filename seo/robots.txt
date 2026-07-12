@@ -1,0 +1,19 @@
+# Abbrevia LLC - robots.txt
+User-agent: *
+Disallow: /admin
+Disallow: /private
+Disallow: /*.json$
+Disallow: /search
+
+Allow: /
+
+Sitemap: https://abbrevia.com/seo/sitemap.xml
+
+# Specific rules for search engines
+User-agent: Googlebot
+Disallow: 
+Crawl-delay: 1
+
+User-agent: Bingbot
+Disallow: 
+Crawl-delay: 1
